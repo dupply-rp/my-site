@@ -16,7 +16,7 @@ import { openCookieConsentPreferences } from '../lib/cookieConsent'
 import '../styles/landing.css'
 import '../styles/home.css'
 
-const UPDATED_AT = '27 de agosto de 2026'
+const UPDATED_AT = '24 de dezembro de 2026'
 
 export function PrivacyPage() {
   return (
@@ -30,7 +30,7 @@ export function PrivacyPage() {
           <h1>Política de Privacidade</h1>
           <p className="legal-lead">
             Esta página explica, em linguagem direta, quais dados a Dupply trata quando você usa o site,
-            o diagnóstico gratuito ou a plataforma de atendimento Dupply Atende — e para quê.
+            o diagnóstico gratuito, a plataforma de atendimento Atende ou o aplicativo dela, e para quê.
           </p>
           <p className="legal-updated">Última atualização: {UPDATED_AT}</p>
 
@@ -139,6 +139,37 @@ export function PrivacyPage() {
               o que revoga o token — e solicitar a eliminação do histórico. O passo a passo está na{' '}
               <Link to={EXCLUSAO_DADOS_PATH}>página de exclusão de dados</Link>.
             </p>
+            <h3 id="atende-aplicativo">Aplicativo Atende (iPhone, iPad e Android)</h3>
+            <p>
+              O aplicativo é usado pela equipe da empresa cliente para responder às mesmas conversas
+              pelo celular ou tablet. Não há cadastro nem compra nele. Além do que está acima, ele
+              trata:
+            </p>
+            <ul>
+              <li>
+                <strong>Conta de quem atende:</strong> nome e e-mail, para entrar e assinar as
+                respostas. O acesso fica guardado na área protegida do aparelho.
+              </li>
+              <li>
+                <strong>Câmera, fotos e arquivos:</strong> só quando a pessoa escolhe anexar algo.
+                Apenas o item escolhido é enviado.
+              </li>
+              <li>
+                <strong>Microfone:</strong> só durante a gravação de uma mensagem de voz iniciada
+                pela pessoa.
+              </li>
+              <li>
+                <strong>Avisos no aparelho:</strong> um identificador do aparelho, para avisar que
+                chegou mensagem. Ele deixa de ser usado quando a pessoa sai do aplicativo. O aviso
+                passa pelos serviços da Expo, da Apple e do Google e pode mostrar o nome do contato e
+                o começo da mensagem.
+              </li>
+            </ul>
+            <p>
+              O aplicativo não acessa a localização nem a agenda de contatos, não mostra anúncios e
+              não rastreia a pessoa em outros aplicativos ou sites. As permissões podem ser retiradas
+              a qualquer momento nos ajustes do aparelho.
+            </p>
           </section>
 
           <section className="legal-section">
@@ -177,6 +208,10 @@ export function PrivacyPage() {
               <li>
                 <strong>Cloudflare R2</strong> — armazenamento privado das mídias recebidas nas
                 conversas.
+              </li>
+              <li>
+                <strong>Expo, Apple e Google:</strong> entrega dos avisos do aplicativo Atende no
+                aparelho de quem atende.
               </li>
             </ul>
           </section>
