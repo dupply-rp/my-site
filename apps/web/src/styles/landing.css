@@ -1238,6 +1238,13 @@ body.menu-open .whatsapp-fab {
   color: var(--ink);
 }
 
+.legal-section h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin: 1.5rem 0 0.5rem;
+  color: var(--ink);
+}
+
 .legal-section p,
 .legal-section li {
   color: var(--text);
