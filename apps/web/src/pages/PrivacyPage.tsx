@@ -264,6 +264,12 @@ export function PrivacyPage() {
               </li>
             </ul>
             <p>
+              No site do Atende, as páginas de início, cadastro e termos usam o Google Analytics 4
+              somente se você aceitar no aviso de cookies do próprio site. As telas de login, de senha
+              e o sistema não são medidos. Você pode mudar a escolha a qualquer momento em Cookies, no
+              rodapé do site.
+            </p>
+            <p>
               Você pode mudar a escolha a qualquer momento:{' '}
               <button
                 type="button"
